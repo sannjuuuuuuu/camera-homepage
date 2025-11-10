@@ -15,3 +15,4 @@ A responsive front-end mockup of a camera store homepage demonstrating UI/UX des
 
 ## Author
 Designed and implemented by: Your Name
+"# camera-homepage" 
